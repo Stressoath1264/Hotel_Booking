@@ -1,0 +1,7 @@
+deposit_type,hotel,bookings,cancellations,cancellation_rate
+No Deposit,City Hotel,52414,15204,0.2900751707559049
+No Deposit,Resort Hotel,33670,7796,0.23154143154143153
+Non Refund,City Hotel,845,821,0.9715976331360947
+Non Refund,Resort Hotel,193,162,0.8393782383419689
+Refundable,City Hotel,15,10,0.6666666666666666
+Refundable,Resort Hotel,92,16,0.17391304347826086
